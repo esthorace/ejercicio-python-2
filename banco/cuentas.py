@@ -10,4 +10,7 @@ class CuentaBancaria:
         return "Monto inválido"
 
     def retirar(self, monto):
-        pass
+        if monto > 0:
+            self.saldo -= monto
+            return f"Retiro exitoso. Nuevo saldo: ${self.saldo}"
+        return "Monto inválido"

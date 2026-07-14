@@ -20,7 +20,12 @@ while True:
             print("Error, no es un entero")
 
     if opcion == "2":
-        pass
+        monto_str = input("Monto a retirar: ")
+        if monto_str.isdigit():
+            monto = int(monto_str)
+            print(cuenta.retirar(monto))
+        else:
+            print("Error, no es un entero")
 
     if opcion == "3":
         break
